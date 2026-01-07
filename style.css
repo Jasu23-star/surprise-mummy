@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #ffe6f0, #ffd1dc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 50px;
+  border-radius: 30px;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: floatIn 1.5s ease;
+}
+
+/* Handwritten title */
+h1 {
+  font-family: 'Pacifico', cursive;
+  color: #e75480;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+/* Message */
+#message {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.love-image {
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 1s ease;
+  display: block;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 25px;
+}
+
+button {
+  padding: 12px 24px;
+  margin: 8px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  color: white;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.25);
+}
+
+/* Animation */
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
